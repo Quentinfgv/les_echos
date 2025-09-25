@@ -1,0 +1,361 @@
+/*commun*/
+body {
+    background-color: whitesmoke;
+}
+
+header {
+    text-align: center;
+}
+
+.bannière {
+
+
+    height: 150px;
+
+
+}
+
+footer {
+    text-align: center;
+    background-color: ghostwhite;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #007bff;
+    text-decoration: underline;
+}
+
+h1 {
+    font-family: 'Merriweather';
+    font-size: 30px;
+}
+
+h2 {
+    font-family: 'Merriweather';
+    font-size: 20px;
+}
+
+h3 {
+    font-family: 'Merriweather';
+    font-size: 20px;
+
+}
+
+p {
+    font-family: 'Montserrat';
+
+}
+
+a {
+    color: black;
+}
+
+#p6 {
+    text-align: center;
+
+}
+
+
+
+/*acceuil*/
+
+.container {
+    display: flex;
+    flex-direction: row;
+}
+
+
+@media(max-width:180px) {
+    .description {
+        display: flex;
+        flex-direction: column;
+
+    }
+}
+
+.box1 {
+    background-image: url('img/photo5.jpeg');
+    height: 50px;
+    padding: 10%;
+    text-align: center;
+    margin: 5%;
+
+}
+
+
+.box2 {
+    background-image: url('img/photo5.jpeg');
+    height: 50px;
+    padding: 10%;
+    text-align: center;
+    margin: 5%;
+}
+
+.box3 {
+    background-image: url('img/photo5.jpeg');
+    height: 50px;
+    padding: 10%;
+    text-align: center;
+    margin: 5%;
+}
+
+.box4 {
+    background-image: url('img/photo5.jpeg');
+    height: 50px;
+    padding: 10%;
+    text-align: center;
+    margin: 5%;
+}
+
+.box5 {
+    background-image: url('img/photo5.jpeg');
+    height: 50px;
+    padding: 10%;
+    text-align: center;
+    margin: 5%;
+}
+
+.box6 {
+    background-image: url('img/photo5.jpeg');
+    height: 50px;
+    padding: 10%;
+    text-align: center;
+    margin: 5%;
+
+}
+
+#alpha {
+
+    font-family: 'Montserrat';
+    margin-left: 25%;
+}
+
+#beta {
+    margin-left: 20%;
+}
+
+
+
+/*article*/
+
+h2 {
+    text-align: center;
+}
+
+.box {
+    background-color: ghostwhite;
+    height: 50px;
+    padding: 10%;
+    text-align: center;
+    margin-right: 10%;
+    margin-left: 10%;
+}
+
+p {
+
+    font-family: 'Montserrat';
+}
+
+footer {
+    background-color: whitesmoke;
+    height: 150px;
+    text-align: center;
+    flex-direction: row;
+}
+
+/* groupe les echos*/
+#photo1 {
+    background-image: url('img/Echos.jpg');
+
+}
+
+h3 {
+    text-align: center;
+
+}
+
+h4 {
+
+    text-align: center;
+}
+
+#sous-titre {
+
+    text-align: center;
+}
+
+li {
+
+    margin-left: 10%;
+}
+
+#p1 {
+
+    margin-left: 10%;
+}
+
+
+/* sa direction digital*/
+
+#p4 {
+    margin-left: 10%;
+}
+
+#photo2 {
+    background-image: url(img/direction-digitale.jpeg);
+}
+
+
+
+/*service*/
+
+#p20 {
+    margin-left: 10%;
+}
+
+/* entretiens*/
+#epsilon {
+    margin-left: 10%;
+    background-size: cover;
+}
+
+/*services*/
+
+#photo3 {
+    background-image: url('img/Organigramme_Direction\ Digital.jpg');
+    background-size: 100%;
+    width: 600px;
+    height: 100px;
+    margin-left: 18%;
+}
+
+
+/*objectifs*/
+#p15 {
+    margin-left: 10%;
+}
+
+#p16 {
+    margin-left: 10%;
+}
+
+#photo4 {
+    background-image: url('img/objectifs.avif');
+    background-size: 100%;
+    width: 450px;
+    height: 400px;
+    margin-left: 25%;
+}
+
+/*avis*/
+#p17 {
+    margin-left: 10%;
+}
+
+#p18 {
+    margin-left: 10%;
+}
+
+#p19 {
+
+    margin-left: 10%;
+}
+
+#photo5 {
+    background-image: url('img/avis.jpeg');
+    background-size: 100%;
+    width: 600px;
+    height: 100px;
+    margin-left: 18%;
+}
+
+/*back*/
+#p14 {
+    margin-left: 10%;
+}
+
+#photo6 {
+    background-image: url('img/Web-developpeur.jpg');
+    background-size: 100%;
+    width: 600px;
+    height: 100px;
+    margin-left: 18%;
+}
+
+/*front*/
+#front1 {
+    margin-left: 10%;
+}
+
+#photo7 {
+    background-image: url("img/dev-front.jpeg");
+    background-size: 100%;
+    width: 600px;
+    height: 150px;
+    margin-left: 18%;
+}
+
+/*mobile*/
+#mobile1 {
+    margin-left: 10%;
+}
+
+#photo8 {
+    background-image: url('img/dev-mobile.jpeg');
+    background-size: 800px;
+    width: 500px;
+    height: 200px;
+    margin-left: 20%;
+}
+
+/*designer*/
+
+#photo9 {
+    background-image: url('img/web-design.jpeg');
+    background-size: 100%;
+    width: 600px;
+    height: 200px;
+    margin-left: 20%;
+}
+
+/*manageur*/
+#p23 {
+    margin-left: 10%;
+}
+
+#p24 {
+    margin-left: 10%;
+}
+
+#photo10 {
+    background-image: url('img/manageurs.jpeg');
+    background-size: 100%;
+    width: 600px;
+    height: 200px;
+    margin-left: 20%;
+}
+
+/*product owner*/
+#p21 {
+    margin-left: 10%;
+}
+
+#photo11 {
+    background-image: url('img/product-owner.jpeg');
+    background-size: 100%;
+    width: 600px;
+    height: 200px;
+    margin-left: 20%;
+}
